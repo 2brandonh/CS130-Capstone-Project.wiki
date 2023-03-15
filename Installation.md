@@ -11,7 +11,6 @@
 3. Open Terminal
 
 4. Change your working directory to the location where you want this cloned directory to be in.
-     ### Example
      `mkdir CS130-IntelliJobProject`
 
      `cd CS130-IntelliJobProject`
