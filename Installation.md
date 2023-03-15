@@ -14,7 +14,7 @@
 
 ### Example
 `mkdir CS130-IntelliJobProject  
-cd CS130-IntelliJobProject`
+  cd CS130-IntelliJobProject`
 
 5. Type `git clone` and paste the URL from the HTTPS tab.
 
