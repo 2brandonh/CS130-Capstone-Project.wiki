@@ -1,8 +1,6 @@
 # Installation
 
-## Clone the GitHub repository
-
-1. To clone the repository using HTTPS, navigate to the "Code" dropdown menu.
+1. Clone the repository using HTTPS, and navigate to the "Code" dropdown menu.
 
 2. Click into the HTTPS tab and press the Copy button next to the link as shown in the image below.
 
