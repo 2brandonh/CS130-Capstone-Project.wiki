@@ -13,8 +13,8 @@
 4. Change your working directory to the location where you want this cloned directory to be in.
 
 ### Example
-`mkdir CS130-IntelliJobProject  
-  cd CS130-IntelliJobProject`
+`mkdir CS130-IntelliJobProject. 
+\cd CS130-IntelliJobProject`
 
 5. Type `git clone` and paste the URL from the HTTPS tab.
 
