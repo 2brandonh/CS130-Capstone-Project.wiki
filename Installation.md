@@ -4,14 +4,13 @@
 
 2. Click into the HTTPS tab and press the Copy button next to the link as shown in the image below.
 
-> > ![Screenshot 2023-03-15 at 4 20 50 PM](https://user-images.githubusercontent.com/35384393/225465357-7611c1be-c4f4-4ded-b4cf-91ee5e7db1ed.png)
+     ![Screenshot 2023-03-15 at 4 20 50 PM](https://user-images.githubusercontent.com/35384393/225465357-7611c1be-c4f4-4ded-b4cf-91ee5e7db1ed.png)
 ***
 
 
 3. Open Terminal
 
 4. Change your working directory to the location where you want this cloned directory to be in.
-
      ### Example
      `mkdir CS130-IntelliJobProject`
 
