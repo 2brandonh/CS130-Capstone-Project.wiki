@@ -1,3 +1,5 @@
+# How does jobseeker <-> job matching work?
+
 ## Jobseeker Tags
 
 * When a jobseeker creates an account, they enter info on their ideal job.
