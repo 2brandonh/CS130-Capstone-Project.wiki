@@ -25,9 +25,13 @@
 
 # How does the DaVinci API call work?
 
+## Sequence Diagram
+
 * The diagram below gives an overview of how the call to the DaVinci API is made.
 
 ![Screenshot 2023-03-16 at 12 35 07 PM](https://user-images.githubusercontent.com/35384393/225733486-ee65b242-f4d0-4c13-b01b-7b497052fca4.png)
+
+## Prompt Engineering
 
 * We use prompt engineering to make sure we get valuable results for the user. Here are the prompts we use for the cover letter generator and resume review below.
 <img width="718" alt="Screenshot 2023-03-16 at 12 37 25 PM" src="https://user-images.githubusercontent.com/35384393/225733944-b726c7e6-f43c-4918-b60b-c20f36cd7f02.png">
