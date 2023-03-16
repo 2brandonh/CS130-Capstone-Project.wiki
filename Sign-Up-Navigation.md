@@ -12,4 +12,6 @@
 
 <img width="775" alt="Screenshot 2023-03-16 at 11 26 33 AM" src="https://user-images.githubusercontent.com/35384393/225717904-ddbffa28-f491-4df5-aef7-31b36e7996b9.png">
 
+4. Wait for the page to load and then refresh the page to display your **Jobseeker**/**Employer** home screen.
+
 <img width="679" alt="Screenshot 2023-03-16 at 11 26 47 AM" src="https://user-images.githubusercontent.com/35384393/225717996-ca2e1db3-6b05-46af-8c02-a5919f853bee.png">
