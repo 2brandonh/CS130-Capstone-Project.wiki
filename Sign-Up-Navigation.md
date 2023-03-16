@@ -8,7 +8,7 @@
 
 <img width="1440" alt="Screenshot 2023-03-16 at 11 24 00 AM" src="https://user-images.githubusercontent.com/35384393/225717366-8f06287d-9791-40fa-a444-0a1757f97b6d.png">
 
-3. Click **Find your next job** or **Find your next talent** depending on whether you are signing up as a jobseeker or employer, respectively.
+3. Click **Find your next job** if you're signing up as a **Jobseeker** or **Find your next talent** if you're signing up as an **Employer**.
 
 <img width="775" alt="Screenshot 2023-03-16 at 11 26 33 AM" src="https://user-images.githubusercontent.com/35384393/225717904-ddbffa28-f491-4df5-aef7-31b36e7996b9.png">
 
