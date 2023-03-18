@@ -1,4 +1,4 @@
-# Welcome to the CS130-Capstone-Project wiki!
+# Welcome to the Intellijob wiki!
 
 ![image](https://user-images.githubusercontent.com/55301211/226126303-d8d58492-293b-498b-a3d8-98b54bc7bad7.png)
 
