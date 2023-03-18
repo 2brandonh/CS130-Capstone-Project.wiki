@@ -1,6 +1,6 @@
 # Welcome to the CS130-Capstone-Project wiki!
 
-![](https://imgur.com/wapRoWK)
+![intellijob](https://user-images.githubusercontent.com/55301211/226126276-51203242-0de2-40ec-8285-4a09a36c5fe3.png)
 
 This wiki catalogues the design approach we took for our project, including documentation of major frontend/backend components and API endpoints.
 
